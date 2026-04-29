@@ -1,0 +1,12 @@
+0 Разное show_misc
+0 Сотрудники show_employees
+0 Приказы show_orders
+0 Документы show_documents
+0 Справочники
+1 Отделы show_departments
+1 Города show_cities
+1 Должности show_positions
+0 Окно show_window
+0 Справка
+1 Оглавление show_contents
+1 О программе show_about

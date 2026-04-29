@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch BomLab1",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build BomLab1",
+      "program": "${workspaceFolder}/BomLab1/bin/Debug/net8.0/BomLab1.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
